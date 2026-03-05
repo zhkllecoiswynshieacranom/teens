@@ -27,6 +27,7 @@ body::before {
     background: rgba(0, 0, 0, 0.75);
     z-index: -1;
 }
+
 .main-nav {
     background-color: rgba(255, 255, 255, 0.95);
     backdrop-filter: blur(10px);
@@ -95,6 +96,7 @@ body::before {
     background-color: #d35400;
     margin: 15px auto 0;
 }
+
 .mag-title {
     font-family: 'Playfair Display', serif;
     font-size: 5rem;
@@ -214,6 +216,7 @@ body::before {
     color: #555;
     font-size: 1rem;
 }
+
 .news-item {
     margin-bottom: 70px;
     padding-bottom: 50px;
@@ -228,12 +231,26 @@ body::before {
     width: 100%;
     max-width: 300px;
     display: block;
-    margin: 0auto;
+    margin: 0 auto; /* fixed typo */
     border: 4px solid #333;
     padding: 5px;
     border-radius: 8px;
     box-shadow: 0 4px 10px rgba(0,0,0,0.4);
     transition: all 0.4s ease;
+}
+
+.article-img-frame {
+    border: 3px solid #d35400;
+    padding: 5px;
+    max-width: 400px;
+    margin: 20px auto;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.article-img-frame img {
+    width: 100%;
+    display: block;
+    border-radius: 4px;
 }
 
 .article-img:hover {
@@ -358,25 +375,26 @@ footer p {
     opacity: 0.7;
     font-family: 'Lato', sans-serif;
 }
+
 @media (max-width: 768px) {
     .mag-title {
         font-size: 3rem;
     }
-    
+
     .section-title {
         font-size: 2rem;
     }
-    
+
     .author-profile {
         flex-direction: column;
         text-align: center;
     }
-    
+
     .profile-pic img {
         margin-right: 0;
         margin-bottom: 15px;
     }
-    
+
     .coverlines ul {
         flex-direction: column;
         gap: 15px;
